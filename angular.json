@@ -26,9 +26,12 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
+                "input":"src/assets"
               }
-            ],
+
+
+            ],            "scripts": [],
+
             "styles": [
               "src/styles.scss"
             ]
