@@ -1,11 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { CoreModule } from './core/core-module';
-import { SharedModule } from './shared/shared-module';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,CoreModule,SharedModule],
+  standalone: true,
+  imports: [RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

@@ -1,7 +1,13 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
+import { CourseList } from './course-list/course-list';
 
-const routes: Routes = [];
+const routes: Routes = [
+   {
+    path: '',
+    component: CourseList
+  }
+];
 
 @NgModule({
   imports: [RouterModule.forChild(routes)],

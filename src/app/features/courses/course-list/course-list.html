@@ -1,0 +1,28 @@
+<section class="courses-page">
+
+  <!-- 🔍 Search -->
+  <div class="search-bar">
+    <input matInput placeholder="Search courses..." [(ngModel)]="searchText">
+  </div>
+
+  <!-- 📚 Course Grid -->
+  <div class="course-grid">
+
+    <mat-card class="course-card" *ngFor="let course of filteredCourses">
+
+      <img mat-card-image [src]="course.image">
+
+      <mat-card-content>
+        <h3>{{ course.title }}</h3>
+        <p>{{ course.category }}</p>
+      </mat-card-content>
+
+      <mat-card-actions>
+        <button mat-button color="primary">View Details</button>
+      </mat-card-actions>
+
+    </mat-card>
+
+  </div>
+
+</section>
